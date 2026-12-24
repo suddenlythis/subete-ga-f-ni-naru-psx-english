@@ -1,0 +1,13 @@
+Subete ga F ni Naru: The Perfect Insider (PS1) - English translation v1.0 - SHA-1 checksums
+
+The release download
+53a920cc23f053ae11036411772013accab95e62  SubeteGaF-EN-v1.0.zip
+
+Files inside the zip
+0eec93dbc1b5e4443db7a93ffec25fa118c7656b  SubeteGaF-EN-v1.0.xdelta
+
+Your original files
+7467885c60045641a60b5fb1d7eb256169d7d395  Subete ga F ni Naru (Japan).bin
+
+After patching
+92c276b1e314cd6c77ccc636eb35bf58d28a4605  Subete ga F ni Naru (English).bin
